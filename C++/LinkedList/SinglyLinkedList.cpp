@@ -1,39 +1,40 @@
 #include<iostream>
 
-using namespace std;
-// this is a linked list node 
+
 class Node{
     public:
     int data;
     Node* next;
-    Node(int new_data){
-        this->data = new_data;
-        this->next = NULL;
+};
+
+class list {
+    Node* head;
+    Node* tail;
+    public:
+    list(){
+        head = tail = NULL;
+    }
+    void push_front(int val){
+        Node* newNode = new Node(val); // dynamic create linked list  in heap
+         if (head == NULL){   // if head is null means linked list is empty
+             head = tail = newNode;
+             return;
+         }else{
+            newNode->next = head;
+            head = newNode;
+         }
     }
 };
 
-// A function that traverse and print the singly linked list
-
-void traverse(Node* head){
-    while (head != NULL){
-        cout<< head->data;
-
-        if(head-> next != NULL)
-           cout << "->";
-           head = head -> next;
-    }
-    cout << endl; 
-}
-
-
 int main(){
-    // create a linked list data
-
-    Node* head = new Node(10);
-    head->next = new Node(20);
-    head->next->next = new Node(30);
-    head->next->next->next = new Node(40);
-    traverse(head);
+      list names;
+      names.push_front(3);
+      names.push_front(4);
+      names.push_front(8);
+      names.push_front(9);
 
     return 0;
 }
+
+
+ 
