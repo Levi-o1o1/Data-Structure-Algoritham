@@ -1,0 +1,12 @@
+class Solution {
+public:
+    int largestElement(vector<int>& nums) {
+          int asume = nums[0];
+          for(int i = 1; i< nums.size(); i ++){
+             if(nums[i] > asume){
+                asume = nums[i];
+             }
+          }
+          return asume;
+    }
+};
