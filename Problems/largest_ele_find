@@ -10,3 +10,11 @@ public:
           return asume;
     }
 };
+
+int main(){
+
+
+
+
+   return 0;
+}
