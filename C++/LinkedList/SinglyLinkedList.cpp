@@ -1,6 +1,5 @@
 #include<iostream>
 
-
 class Node{
     public:
     int data;
@@ -12,11 +11,9 @@ class Node{
     }
 };
 class list{
-      
-
 
     void insertFront(Node*& head, int val ){
-        Node* newNode = new Node();
+        Node* newNode = new Node;
         newNode->data = val;
         newNode->next = head;
         head = newNode;
@@ -25,10 +22,9 @@ class list{
 
 int main(){
       list names;
-      names.push_front(3);
-      names.push_front(4);
-      names.push_front(8);
-      names.push_front(9);
+      names.insertFront(3);
+      names.insertFront(3);
+      names.insertFront(9);
 
     return 0;
 }
